@@ -1,23 +1,23 @@
 {
- "verificado_em": "2026-12-31T07:03:38-03:00",
+ "verificado_em": "2026-12-31T07:16:42-03:00",
  "fontes": [
   {
    "id": "anvisa",
    "nome": "Anvisa: atos do dia no Diário Oficial",
    "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirEmentario&cod_modulo=293&cod_menu=8499",
    "ok": true,
-   "ultima_ok": "2026-12-31T07:03:38-03:00",
+   "ultima_ok": "2026-12-31T07:16:42-03:00",
    "falha_desde": null,
    "erro": null,
    "aviso": null,
-   "lidos": 416
+   "lidos": 62
   },
   {
    "id": "mapa-consultas",
    "nome": "MAPA: consultas públicas",
    "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/colecao-consulta-publica",
    "ok": true,
-   "ultima_ok": "2026-12-31T07:03:38-03:00",
+   "ultima_ok": "2026-12-31T07:16:42-03:00",
    "falha_desde": null,
    "erro": null,
    "aviso": null,
@@ -28,11 +28,11 @@
    "nome": "MAPA: notícias sobre regras",
    "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias",
    "ok": true,
-   "ultima_ok": "2026-12-31T07:03:38-03:00",
+   "ultima_ok": "2026-12-31T07:16:42-03:00",
    "falha_desde": null,
    "erro": null,
    "aviso": null,
-   "lidos": 90
+   "lidos": 30
   }
  ],
  "achados": [
@@ -79,7 +79,7 @@
    "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000481&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "fonte": "anvisa",
    "orgao": "Anvisa",
-   "titulo": "r Instrução Normativa Anvisa nº 481, de 16/12/2026",
+   "titulo": "Instrução Normativa Anvisa nº 481, de 16/12/2026",
    "ementa": "Altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
    "data": "2026-12-18",
    "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000481&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
@@ -94,7 +94,7 @@
    "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001442&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "fonte": "anvisa",
    "orgao": "Anvisa",
-   "titulo": "Ativo (a) Consulta Pública nº 1.442, de 11/12/2026",
+   "titulo": "Consulta Pública nº 1.442, de 11/12/2026",
    "ementa": "Torna pública a abertura da Consulta Pública nº 1.818, de 11 de dezembro de 2026, para envio de comentários e sugestões ao texto da proposta de Instrução Normativa que altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
    "data": "2026-12-15",
    "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001442&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
@@ -148,7 +148,7 @@
    "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001440&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "fonte": "anvisa",
    "orgao": "Anvisa",
-   "titulo": "Ativo (a) Consulta Pública nº 1.440, de 30/11/2026",
+   "titulo": "Consulta Pública nº 1.440, de 30/11/2026",
    "ementa": "Torna pública a abertura da Consulta Pública nº 1.440, de 30 de novembro de 2026, para envio de comentários e sugestões ao texto da proposta de Instrução Normativa Anvisa que altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
    "data": "2026-12-04",
    "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001440&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
