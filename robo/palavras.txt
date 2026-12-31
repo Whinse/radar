@@ -1,6 +1,7 @@
 # PALAVRAS QUE O ROBÔ PROCURA
-# Uma por linha. Acento e maiúscula não importam. O plural com "s" já conta.
-#   *  no fim aceita qualquer final:   rotul*  acha rotulagem, rótulo, rotulado
+# Uma por linha, no singular. Acento e maiúscula não importam, e o plural já conta:
+#   padrão oficial  acha também  padrões oficiais
+#   *  no fim aceita qualquer final:   vegeta*  acha vegetal, vegetais, vegetação
 #   +  exige as duas na mesma norma:   boas práticas + alimento
 # Linha que começa com # é só comentário e o robô pula.
 
@@ -14,18 +15,28 @@ milho
 farinha
 glicose
 maltodextrina
+glucose
+dextrina
 alimento
+alimentar
+alimentício
+alimentícia
 aditivo
 coadjuvante de tecnologia
-coadjuvantes de tecnologia
-rótulo + alimento
-rotulagem
+edulcorante
+aromatizante
+enzima
+rotulagem + alimento
+rotulagem + bebida
+rotulagem + vegetal
+rotulagem nutricional
 alergênico
 contaminante
 micotoxina
 aflatoxina
-contato com alimentos
-embalage* + alimento
+contato com alimento
+embalagem + alimento
+monografia + agrotóxico
 boas práticas + alimento
 boas práticas + vegeta*
 padrão oficial de classificação
@@ -35,8 +46,13 @@ alimentação animal
 organismo geneticamente modificado
 transgênico
 
-# Se uma destas aparecer, o robô descarta (nomeações, licenças de empresas etc.)
+# Se uma destas aparecer, o robô descarta (nomeações, contratos, licenças de empresas etc.)
+# RDC, instrução normativa e consulta pública nunca são descartadas por esta lista.
 [ignorar]
+termo de aditivo
+termo aditivo
+aviso de licitação
+contrato
 encargo de substituto
 função comissionada
 cargo comissionado
