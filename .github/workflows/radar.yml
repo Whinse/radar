@@ -1,0 +1,41 @@
+# Este arquivo diz ao GitHub quando e como rodar o robô.
+name: Atualizar o Radar
+
+on:
+  schedule:
+    # Minuto e hora em UTC: 11h37 UTC = 8h37 em Brasília.
+    # Depois das 8h, porque a Anvisa carrega os atos do dia entre 5h e 8h.
+    # Minuto 37, porque na hora cheia o GitHub fica lotado e atrasa.
+    - cron: "37 11 * * *"
+  workflow_dispatch: # botão "Run workflow", para rodar à mão
+
+# Só a permissão de que ele precisa: gravar arquivo neste repositório.
+permissions:
+  contents: write
+
+# Nunca duas execuções ao mesmo tempo, para uma não apagar a outra.
+concurrency:
+  group: radar
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Consultar as fontes oficiais
+        run: python3 robo/radar.py
+
+      - name: Gravar o resultado no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/achados.json
+          git commit -m "Radar: consulta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git pull --rebase
+          git push
+
+      # Fica vermelho (e o GitHub avisa por e-mail) se uma fonte falhar 3 dias seguidos.
+      - name: Conferir se alguma fonte parou
+        run: python3 robo/radar.py --conferir
