@@ -1,0 +1,62 @@
+# PALAVRAS QUE O ROBÔ PROCURA
+# Uma por linha. Acento e maiúscula não importam. O plural com "s" já conta.
+#   *  no fim aceita qualquer final:   rotul*  acha rotulagem, rótulo, rotulado
+#   +  exige as duas na mesma norma:   boas práticas + alimento
+# Linha que começa com # é só comentário e o robô pula.
+
+[procurar]
+amido
+amiláceo
+fécula
+polvilho
+mandioca
+milho
+farinha
+glicose
+maltodextrina
+alimento
+aditivo
+coadjuvante de tecnologia
+coadjuvantes de tecnologia
+rótulo + alimento
+rotulagem
+alergênico
+contaminante
+micotoxina
+aflatoxina
+contato com alimentos
+embalage* + alimento
+boas práticas + alimento
+boas práticas + vegeta*
+padrão oficial de classificação
+classificação vegetal
+origem vegetal
+alimentação animal
+organismo geneticamente modificado
+transgênico
+
+# Se uma destas aparecer, o robô descarta (nomeações, licenças de empresas etc.)
+[ignorar]
+encargo de substituto
+função comissionada
+cargo comissionado
+do cargo de
+autorização de funcionamento
+certificação de boas práticas
+programa de aquisição de alimentos
+
+# Notícia do MAPA só entra se também falar de regra. Sem isto, entraria feira e entrega de trator.
+[noticia precisa ter]
+portaria
+instrução normativa
+consulta pública
+regulament*
+norma
+normativ*
+decreto
+lei
+recolhimento
+proíbe
+proibição
+exigência
+padrão oficial
