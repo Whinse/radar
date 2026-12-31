@@ -1,38 +1,50 @@
 {
- "verificado_em": "2026-12-31T07:16:42-03:00",
+ "verificado_em": "2026-12-31T07:49:45-03:00",
  "fontes": [
   {
    "id": "anvisa",
    "nome": "Anvisa: atos do dia no Diário Oficial",
    "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirEmentario&cod_modulo=293&cod_menu=8499",
    "ok": true,
-   "ultima_ok": "2026-12-31T07:16:42-03:00",
+   "ultima_ok": "2026-12-31T07:49:45-03:00",
+   "ultimo_item": "2026-12-31",
    "falha_desde": null,
    "erro": null,
-   "aviso": null,
-   "lidos": 62
+   "aviso": "veio lista incompleta em 07/12/2026, 14/12/2026, 21/12/2026, 28/12/2026, 30/12/2026; confira no site",
+   "lidos": 491,
+   "dias_cortados": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21",
+    "2026-12-28",
+    "2026-12-30"
+   ]
   },
   {
    "id": "mapa-consultas",
    "nome": "MAPA: consultas públicas",
    "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/colecao-consulta-publica",
    "ok": true,
-   "ultima_ok": "2026-12-31T07:16:42-03:00",
+   "ultima_ok": "2026-12-31T07:49:45-03:00",
+   "ultimo_item": "2026-12-17",
    "falha_desde": null,
    "erro": null,
    "aviso": null,
-   "lidos": 30
+   "lidos": 30,
+   "dias_cortados": []
   },
   {
    "id": "mapa-noticias",
    "nome": "MAPA: notícias sobre regras",
    "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias",
    "ok": true,
-   "ultima_ok": "2026-12-31T07:16:42-03:00",
+   "ultima_ok": "2026-12-31T07:49:45-03:00",
+   "ultimo_item": "2026-12-30",
    "falha_desde": null,
    "erro": null,
    "aviso": null,
-   "lidos": 30
+   "lidos": 90,
+   "dias_cortados": []
   }
  ],
  "achados": [
@@ -76,6 +88,71 @@
    "visto_em": "2026-12-31T07:03:38-03:00"
   },
   {
+   "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000488&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "fonte": "anvisa",
+   "orgao": "Anvisa",
+   "titulo": "Instrução Normativa Anvisa nº 488, de 18/12/2026",
+   "ementa": "Dispõe sobre a alteração das monografias na Relação de Ingredientes Ativos de Agrotóxicos, Saneantes Desinfestantes e Preservativos de Madeira, publicada por meio da Instrução Normativa - IN n° 103, de 19 de outubro de 2021.",
+   "data": "2026-12-21",
+   "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000488&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "palavras": [
+    "monografia e agrotóxico"
+   ],
+   "visto_em": "2026-12-31T07:49:45-03:00"
+  },
+  {
+   "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000487&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "fonte": "anvisa",
+   "orgao": "Anvisa",
+   "titulo": "Instrução Normativa Anvisa nº 487, de 18/12/2026",
+   "ementa": "Dispõe sobre a alteração da monografia do ingrediente ativo A60 - Ácido Abscísico na Relação dos Ingredientes Ativos de Agrotóxicos, Saneantes Desinfestantes e Preservativos de Madeira, publicada por meio da Instrução Normativa - IN nº 103, de 19 de outubro de 2021.",
+   "data": "2026-12-21",
+   "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000487&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "palavras": [
+    "monografia e agrotóxico"
+   ],
+   "visto_em": "2026-12-31T07:49:45-03:00"
+  },
+  {
+   "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000486&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "fonte": "anvisa",
+   "orgao": "Anvisa",
+   "titulo": "Instrução Normativa Anvisa nº 486, de 18/12/2026",
+   "ementa": "Dispõe sobre a alteração das monografias na Relação de Ingredientes Ativos de Agrotóxicos, Saneantes Desinfestantes e Preservativos de Madeira, publicada por meio da Instrução Normativa - IN n° 103, de 19 de outubro de 2021.",
+   "data": "2026-12-21",
+   "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000486&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "palavras": [
+    "monografia e agrotóxico"
+   ],
+   "visto_em": "2026-12-31T07:49:45-03:00"
+  },
+  {
+   "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000485&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "fonte": "anvisa",
+   "orgao": "Anvisa",
+   "titulo": "Instrução Normativa Anvisa nº 485, de 18/12/2026",
+   "ementa": "Dispõe sobre a inclusão da monografia do ingrediente ativo P78 - Pongamia Glabra na Relação dos Ingredientes Ativos de Agrotóxicos, Saneantes Desinfestantes e Preservativos de Madeira, publicada por meio da Instrução Normativa - IN n° 103, de 19 de outubro de 2021.",
+   "data": "2026-12-21",
+   "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000485&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "palavras": [
+    "monografia e agrotóxico"
+   ],
+   "visto_em": "2026-12-31T07:49:45-03:00"
+  },
+  {
+   "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000484&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "fonte": "anvisa",
+   "orgao": "Anvisa",
+   "titulo": "Instrução Normativa Anvisa nº 484, de 18/12/2026",
+   "ementa": "Dispõe sobre a alteração da monografia do ingrediente ativo P67 - Pseudomonas Fluorescens na Relação dos Ingredientes Ativos de Agrotóxicos, Saneantes Desinfestantes e Preservativos de Madeira, publicada por meio da Instrução Normativa - IN nº 103, de 19 de outubro de 2021.",
+   "data": "2026-12-21",
+   "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000484&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "palavras": [
+    "monografia e agrotóxico"
+   ],
+   "visto_em": "2026-12-31T07:49:45-03:00"
+  },
+  {
    "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000481&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "fonte": "anvisa",
    "orgao": "Anvisa",
@@ -85,10 +162,24 @@
    "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000481&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "palavras": [
     "alimento",
+    "alimentar",
     "aditivo",
-    "coadjuvantes de tecnologia"
+    "coadjuvante de tecnologia"
    ],
    "visto_em": "2026-12-31T07:03:38-03:00"
+  },
+  {
+   "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001442&seqAto=RET&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "fonte": "anvisa",
+   "orgao": "Anvisa",
+   "titulo": "Retificação Retifica a Consulta Pública nº 1.442, de 11 de dezembro de 2026",
+   "ementa": ".",
+   "data": "2026-12-17",
+   "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001442&seqAto=RET&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
+   "palavras": [
+    "alimento"
+   ],
+   "visto_em": "2026-12-31T07:49:45-03:00"
   },
   {
    "id": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001442&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
@@ -100,8 +191,9 @@
    "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001442&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "palavras": [
     "alimento",
+    "alimentar",
     "aditivo",
-    "coadjuvantes de tecnologia"
+    "coadjuvante de tecnologia"
    ],
    "visto_em": "2026-12-31T07:03:38-03:00"
   },
@@ -154,8 +246,9 @@
    "link": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=CPB&numeroAto=00001440&seqAto=000&valorAno=2026&orgao=GGALI/ANVISA/MS&cod_modulo=293&cod_menu=8499",
    "palavras": [
     "alimento",
+    "alimentar",
     "aditivo",
-    "coadjuvantes de tecnologia"
+    "coadjuvante de tecnologia"
    ],
    "visto_em": "2026-12-31T07:03:38-03:00"
   }
