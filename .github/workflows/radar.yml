@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main # sempre a versão mais nova, mesmo ao repetir uma execução antiga
 
       - name: Consultar as fontes oficiais
         run: python3 robo/radar.py
