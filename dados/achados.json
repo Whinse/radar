@@ -1,12 +1,12 @@
 {
- "verificado_em": "2027-01-01T15:58:36-03:00",
+ "verificado_em": "2027-01-02T14:30:49-03:00",
  "fontes": [
   {
    "id": "anvisa",
    "nome": "Anvisa: atos do dia no Diário Oficial",
    "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirEmentario&cod_modulo=293&cod_menu=8499",
    "ok": true,
-   "ultima_ok": "2027-01-01T15:58:36-03:00",
+   "ultima_ok": "2027-01-02T14:30:49-03:00",
    "ultimo_item": "2026-12-31",
    "falha_desde": null,
    "erro": null,
@@ -25,7 +25,7 @@
    "nome": "MAPA: consultas públicas",
    "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/colecao-consulta-publica",
    "ok": true,
-   "ultima_ok": "2027-01-01T15:58:36-03:00",
+   "ultima_ok": "2027-01-02T14:30:49-03:00",
    "ultimo_item": "2026-12-17",
    "falha_desde": null,
    "erro": null,
@@ -38,7 +38,7 @@
    "nome": "MAPA: notícias sobre regras",
    "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias",
    "ok": true,
-   "ultima_ok": "2027-01-01T15:58:36-03:00",
+   "ultima_ok": "2027-01-02T14:30:49-03:00",
    "ultimo_item": "2026-12-31",
    "falha_desde": null,
    "erro": null,
